@@ -17,7 +17,7 @@ app.use(bodyparser.json());
 
 app.use(passport.initialize());
 // const localauth =  passport.authenticate('local' , {session : false});
-
+const PORT = process.env.PORT || 3000
 const logreq = (req , res , next)=>{
     console.log(`${req.method}  ${req.url}  at ${new Date().toISOString()}`);
     next();
@@ -40,7 +40,7 @@ app.get('/home' ,passport.authenticate('local' , {session : false}) ,  (req, res
 
 // Start the Express server and listen on port 3000
 app.listen(3000, () => {
-    console.log("Server is running on port" ,process.env.PORT);
+    console.log("Server is running on port" ,PORT);
 });
 
 

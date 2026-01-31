@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 const expess = require('express');
 const router = expess.Router();
-const Menuitem = require('../models/Menuitems');
+const Menuitem = require('../models/menuitems');
 router.post('/', async (req, res) => {
     try {
         // Extract the JSON data sent in the request body

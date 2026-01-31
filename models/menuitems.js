@@ -26,4 +26,4 @@ const MenuSchema  =  new mongoose.Schema({
         default: 0,
     }
 });
-module.exports = mongoose.model('Menuitem', MenuSchema); 
+module.exports = mongoose.model('menuitems', MenuSchema); 
